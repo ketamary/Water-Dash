@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Water Dash</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-card">
+    <header>
+      <p class="brand">charity: water inspired game</p>
+      <h1>Water Dash</h1>
+      <p class="tagline">Collect clean water. Avoid pollution. Help communities win.</p>
+    </header>
+
+    <section class="stats">
+      <div>Score: <strong id="score">0</strong></div>
+      <div>Time: <strong id="time">30s</strong></div>
+      <div>Lives: <strong id="lives">3</strong></div>
+    </section>
+
+    <section class="message" role="status" aria-live="polite">
+      Tap the yellow water cans to collect clean water!
+    </section>
+
+    <section class="grid">
+      <button type="button"></button>
+      <button type="button"></button>
+      <button type="button"></button>
+      <button type="button"></button>
+      <button type="button"></button>
+      <button type="button"></button>
+      <button type="button"></button>
+      <button type="button"></button>
+      <button type="button"></button>
+    </section>
+
+    <section class="progress-area">
+      <p>Community Water Goal</p>
+      <div class="progress">
+        <div id="progress-fill"></div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Game controls">
+      <button class="start-btn" type="button">Start Game</button>
+      <button class="reset-btn" type="button">Reset</button>
+      <button class="how-btn" type="button">How to Play</button>
+    </section>
+
+    <div class="how-modal hidden" role="dialog" aria-modal="true" aria-labelledby="how-title">
+      <div class="how-card">
+        <h2 id="how-title">How to Play</h2>
+        <p>Click Start Game to begin the clean water challenge.</p>
+        <ul>
+          <li>Click 💧 clean water tiles to earn 10 points.</li>
+          <li>Avoid ☁️ pollution tiles because they remove 5 points and 1 life.</li>
+          <li>Collect all 5 water cans before the timer runs out.</li>
+          <li>Press Reset to restart the game at any time.</li>
+        </ul>
+        <button class="close-how-btn" type="button">Got it</button>
+      </div>
+    </div>
+
+    <div class="result-modal hidden" role="dialog" aria-modal="true" aria-labelledby="result-title">
+      <div class="result-card">
+        <h2 id="result-title">Game Over</h2>
+        <p class="result-text">Your final score is shown below.</p>
+        <p class="result-details"></p>
+        <button class="play-again-btn" type="button">Play Again</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
